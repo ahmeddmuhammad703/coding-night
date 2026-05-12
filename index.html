@@ -1,0 +1,1322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hackathon</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo" onclick="navigateTo('home')">
+        <div class="logo-icon">H</div>
+        HelpHub AI
+      </div>
+      <div class="nav-links">
+        <a class="nav-link active" data-page="home" onclick="navigateTo('home')"
+          >Home</a
+        >
+        <a
+          class="nav-link"
+          data-page="dashboard"
+          onclick="navigateTo('dashboard')"
+          >Dashboard</a
+        >
+        <a class="nav-link" data-page="explore" onclick="navigateTo('explore')"
+          >Explore</a
+        >
+        <a class="nav-link" data-page="create" onclick="navigateTo('create')"
+          >Create Request</a
+        >
+        <a
+          class="nav-link"
+          data-page="leaderboard"
+          onclick="navigateTo('leaderboard')"
+          >Leaderboard</a
+        >
+        <a
+          class="nav-link"
+          data-page="notifications"
+          onclick="navigateTo('notifications')"
+          >Notifications</a
+        >
+        <a class="nav-link" data-page="profile" onclick="navigateTo('profile')"
+          >Profile</a
+        >
+        <a class="nav-link" data-page="login" onclick="navigateTo('login')"
+          >Login</a
+        >
+      </div>
+    </nav>
+
+    <div id="page-home" class="page active">
+      <section class="home-hero">
+        <h1>Find help faster.<br />Become help that matters.</h1>
+        <p>
+          Join a community where students, mentors, and professionals connect to
+          solve real problems together.
+        </p>
+        <div class="home-hero-buttons">
+          <button class="btn btn-accent" onclick="navigateTo('explore')">
+            Explore Requests
+          </button>
+          <button class="btn btn-secondary" onclick="navigateTo('create')">
+            Post a Request
+          </button>
+        </div>
+      </section>
+
+      <section class="stats-section">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <h3>384+</h3>
+            <p>Community Members</p>
+          </div>
+          <div class="stat-item">
+            <h3>72+</h3>
+            <p>Active Requests</p>
+          </div>
+          <div class="stat-item">
+            <h3>69+</h3>
+            <p>Problems Solved</p>
+          </div>
+          <div class="stat-item">
+            <h3>156+</h3>
+            <p>Trusted Helpers</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section">
+        <div class="section-title">
+          <h2>From struggling alone to solving together</h2>
+          <p>A simple three-step process to get the help you need</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="process-icon">📝</div>
+            <h3>Clear Request</h3>
+            <p>
+              Describe your problem with context and get AI-assisted suggestions
+              for clarity
+            </p>
+          </div>
+          <div class="process-card">
+            <div class="process-icon">🎯</div>
+            <h3>Find Right People</h3>
+            <p>
+              Our smart matching connects you with helpers who have the skills
+              you need
+            </p>
+          </div>
+          <div class="process-card">
+            <div class="process-icon">🏆</div>
+            <h3>Track Contribution</h3>
+            <p>
+              Build trust through verified contributions and earn recognition
+              badges
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-section">
+        <div class="container">
+          <div class="section-title">
+            <h2>Featured Help Requests</h2>
+            <p>See what the community needs help with right now</p>
+          </div>
+          <div class="requests-grid">
+            <div class="request-card" onclick="navigateTo('detail')">
+              <div class="request-header">
+                <div class="request-tags">
+                  <span class="tag tag-green">Web Development</span>
+                  <span class="tag tag-red">High Priority</span>
+                </div>
+              </div>
+              <h4 class="request-title">
+                Need help making my portfolio responsive
+              </h4>
+              <p class="request-description">
+                I'm struggling with CSS media queries. My portfolio looks great
+                on desktop but breaks on mobile devices.
+              </p>
+              <div class="request-footer">
+                <div class="request-author">
+                  <div class="author-avatar">SK</div>
+                  <div class="author-info">
+                    <span class="author-name">Sara Khan</span>
+                    <span class="author-location">Karachi, PK</span>
+                  </div>
+                </div>
+                <div class="request-interest">
+                  <span>👥 12 interested</span>
+                </div>
+              </div>
+            </div>
+            <div class="request-card" onclick="navigateTo('detail')">
+              <div class="request-header">
+                <div class="request-tags">
+                  <span class="tag tag-purple">Data Science</span>
+                  <span class="tag tag-orange">Medium</span>
+                </div>
+              </div>
+              <h4 class="request-title">
+                Python pandas dataframe merging issue
+              </h4>
+              <p class="request-description">
+                Having trouble merging two dataframes with different column
+                names. Need to understand the merge parameters.
+              </p>
+              <div class="request-footer">
+                <div class="request-author">
+                  <div class="author-avatar">HA</div>
+                  <div class="author-info">
+                    <span class="author-name">Hassan Ali</span>
+                    <span class="author-location">Lahore, PK</span>
+                  </div>
+                </div>
+                <div class="request-interest">
+                  <span>👥 8 interested</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-explore" class="page">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <span onclick="navigateTo('home')">Home</span> /
+            <span>Explore</span>
+          </div>
+          <h1>Browse help requests with filterable community context</h1>
+          <p>
+            Filter by category, urgency, skills, and location to surface the
+            best matches.
+          </p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="explore-container">
+          <aside class="filters-sidebar">
+            <h3
+              style="
+                font-size: 1.1rem;
+                margin-bottom: 1.5rem;
+                color: var(--text-dark);
+              "
+            >
+              Refine the feed
+            </h3>
+
+            <div class="filter-group">
+              <h4>Category</h4>
+              <label class="filter-option">
+                <input type="checkbox" checked /> Web Development
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" checked /> Data Science
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Mobile Development
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> UI/UX Design
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Career Guidance
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Urgency</h4>
+              <label class="filter-option">
+                <input type="checkbox" checked /> High
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" checked /> Medium
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Low
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Skills</h4>
+              <label class="filter-option">
+                <input type="checkbox" /> JavaScript
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Python
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> React
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Figma
+              </label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Location</h4>
+              <label class="filter-option">
+                <input type="checkbox" /> Karachi
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Lahore
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Islamabad
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" /> Remote
+              </label>
+            </div>
+
+            <button
+              class="btn btn-primary"
+              style="width: 100%; margin-top: 1rem"
+            >
+              Apply Filters
+            </button>
+          </aside>
+
+          <main class="requests-grid">
+            <div class="request-card" onclick="navigateTo('detail')">
+              <div class="request-header">
+                <div class="request-tags">
+                  <span class="tag tag-green">Web Development</span>
+                  <span class="tag tag-green">Solved</span>
+                </div>
+              </div>
+              <h4 class="request-title">Need help</h4>
+              <p class="request-description">
+                Looking for someone to review my React code. I'm new to hooks
+                and need guidance on useEffect dependencies.
+              </p>
+              <div class="request-footer">
+                <div class="request-author">
+                  <div class="author-avatar">AK</div>
+                  <div class="author-info">
+                    <span class="author-name">Ayesha Khan</span>
+                    <span class="author-location">Karachi, PK</span>
+                  </div>
+                </div>
+                <div class="request-interest">
+                  <span>👥 5 interested</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="request-card" onclick="navigateTo('detail')">
+              <div class="request-header">
+                <div class="request-tags">
+                  <span class="tag tag-green">Web Development</span>
+                  <span class="tag tag-red">High</span>
+                </div>
+              </div>
+              <h4 class="request-title">
+                Need help making my portfolio responsive before demo day
+              </h4>
+              <p class="request-description">
+                I have a portfolio website that needs to be mobile-friendly. The
+                navigation and grid layout are not responsive.
+              </p>
+              <div class="request-footer">
+                <div class="request-author">
+                  <div class="author-avatar">HA</div>
+                  <div class="author-info">
+                    <span class="author-name">Hassan Ali</span>
+                    <span class="author-location">Lahore, PK</span>
+                  </div>
+                </div>
+                <div class="request-interest">
+                  <span>👥 18 interested</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="request-card" onclick="navigateTo('detail')">
+              <div class="request-header">
+                <div class="request-tags">
+                  <span class="tag tag-blue">Career Guidance</span>
+                  <span class="tag tag-orange">Medium</span>
+                </div>
+              </div>
+              <h4 class="request-title">
+                Need mock interview support for internship applications
+              </h4>
+              <p class="request-description">
+                Applying for frontend internships and want to practice interview
+                questions. Looking for mock interview sessions.
+              </p>
+              <div class="request-footer">
+                <div class="request-author">
+                  <div class="author-avatar">SN</div>
+                  <div class="author-info">
+                    <span class="author-name">Sara Noor</span>
+                    <span class="author-location">Islamabad, PK</span>
+                  </div>
+                </div>
+                <div class="request-interest">
+                  <span>👥 7 interested</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="request-card" onclick="navigateTo('detail')">
+              <div class="request-header">
+                <div class="request-tags">
+                  <span class="tag tag-purple">Data Science</span>
+                  <span class="tag tag-red">High</span>
+                </div>
+              </div>
+              <h4 class="request-title">
+                Need help with machine learning model deployment
+              </h4>
+              <p class="request-description">
+                Trained a sentiment analysis model but struggling to deploy it
+                using Flask. Need guidance on API creation.
+              </p>
+              <div class="request-footer">
+                <div class="request-author">
+                  <div class="author-avatar">MK</div>
+                  <div class="author-info">
+                    <span class="author-name">Maria Khan</span>
+                    <span class="author-location">Remote</span>
+                  </div>
+                </div>
+                <div class="request-interest">
+                  <span>👥 11 interested</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="request-card" onclick="navigateTo('detail')">
+              <div class="request-header">
+                <div class="request-tags">
+                  <span class="tag tag-pink">UI/UX Design</span>
+                  <span class="tag tag-orange">Medium</span>
+                </div>
+              </div>
+              <h4 class="request-title">
+                Figma prototype animation help needed
+              </h4>
+              <p class="request-description">
+                Want to create smooth micro-interactions in Figma. Need help
+                with smart animate and component variants.
+              </p>
+              <div class="request-footer">
+                <div class="request-author">
+                  <div class="author-avatar">AR</div>
+                  <div class="author-info">
+                    <span class="author-name">Ali Raza</span>
+                    <span class="author-location">Karachi, PK</span>
+                  </div>
+                </div>
+                <div class="request-interest">
+                  <span>👥 9 interested</span>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <div id="page-dashboard" class="page">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <span onclick="navigateTo('home')">Home</span> /
+            <span>Dashboard</span>
+          </div>
+          <h1>AI Center</h1>
+          <p>See what the platform intelligence is noticing.</p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="dashboard-grid">
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <span class="dashboard-card-title">Trend Pulse</span>
+              <div class="dashboard-card-icon icon-purple">📊</div>
+            </div>
+            <div class="dashboard-card-value">Web Dev</div>
+            <p class="dashboard-card-label">
+              Most common support area this week
+            </p>
+          </div>
+
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <span class="dashboard-card-title">Urgency Watch</span>
+              <div class="dashboard-card-icon icon-red">⚡</div>
+            </div>
+            <div class="dashboard-card-value">2</div>
+            <p class="dashboard-card-label">High priority requests pending</p>
+          </div>
+
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <span class="dashboard-card-title">Mentor Pool</span>
+              <div class="dashboard-card-icon icon-green">👥</div>
+            </div>
+            <div class="dashboard-card-value">2</div>
+            <p class="dashboard-card-label">Trusted helpers available now</p>
+          </div>
+        </div>
+
+        <section class="attention-section">
+          <h3>Requests needing attention</h3>
+          <div class="attention-list">
+            <div class="attention-item" onclick="navigateTo('detail')">
+              <div class="attention-info">
+                <span class="attention-title">Need help</span>
+                <div class="attention-meta">
+                  <span class="tag tag-green" style="font-size: 0.75rem"
+                    >Web Development</span
+                  >
+                  <span class="tag tag-red" style="font-size: 0.75rem"
+                    >High Priority</span
+                  >
+                </div>
+              </div>
+              <button class="btn btn-primary btn-small">View</button>
+            </div>
+
+            <div class="attention-item" onclick="navigateTo('detail')">
+              <div class="attention-info">
+                <span class="attention-title"
+                  >Need help making my portfolio responsive before demo
+                  day</span
+                >
+                <div class="attention-meta">
+                  <span class="tag tag-green" style="font-size: 0.75rem"
+                    >Web Development</span
+                  >
+                  <span class="tag tag-red" style="font-size: 0.75rem"
+                    >High Priority</span
+                  >
+                </div>
+              </div>
+              <button class="btn btn-primary btn-small">View</button>
+            </div>
+
+            <div class="attention-item" onclick="navigateTo('detail')">
+              <div class="attention-info">
+                <span class="attention-title"
+                  >Need mock interview support for internship applications</span
+                >
+                <div class="attention-meta">
+                  <span class="tag tag-blue" style="font-size: 0.75rem"
+                    >Career Guidance</span
+                  >
+                  <span class="tag tag-orange" style="font-size: 0.75rem"
+                    >Medium Priority</span
+                  >
+                </div>
+              </div>
+              <button class="btn btn-primary btn-small">View</button>
+            </div>
+
+            <div class="attention-item" onclick="navigateTo('detail')">
+              <div class="attention-info">
+                <span class="attention-title"
+                  >Need help with machine learning model deployment</span
+                >
+                <div class="attention-meta">
+                  <span class="tag tag-purple" style="font-size: 0.75rem"
+                    >Data Science</span
+                  >
+                  <span class="tag tag-red" style="font-size: 0.75rem"
+                    >High Priority</span
+                  >
+                </div>
+              </div>
+              <button class="btn btn-primary btn-small">View</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div id="page-create" class="page">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <span onclick="navigateTo('home')">Home</span> /
+            <span>Create Request</span>
+          </div>
+          <h1>Turn a rough problem into a clear help request</h1>
+          <p>
+            Use our AI-assisted form to create requests that get matched with
+            the right helpers.
+          </p>
+        </div>
+      </div>
+      <div class="container">
+        <div class="create-layout">
+          <form class="create-form">
+            <div class="form-group">
+              <label>Title</label>
+              <input
+                type="text"
+                class="form-input"
+                placeholder="What do you need help with?"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Description</label>
+              <textarea
+                class="form-textarea"
+                placeholder="Describe your problem in detail. Include context, what you've tried, and what you hope to achieve."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Tags</label>
+              <div class="tags-input">
+                <span class="tag-item">
+                  JavaScript <span class="tag-remove">×</span>
+                </span>
+                <span class="tag-item">
+                  Debugging <span class="tag-remove">×</span>
+                </span>
+                <span class="tag-item">
+                  Review <span class="tag-remove">×</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Category</label>
+              <select class="form-select">
+                <option>Web Development</option>
+                <option>Data Science</option>
+                <option>Mobile Development</option>
+                <option>UI/UX Design</option>
+                <option>Career Guidance</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Urgency</label>
+              <select class="form-select">
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+              </select>
+            </div>
+
+            <div style="display: flex; gap: 1rem; margin-top: 2rem">
+              <button type="button" class="btn btn-secondary" style="flex: 1">
+                Apply AI suggestions
+              </button>
+              <button type="button" class="btn btn-accent" style="flex: 1">
+                Publish request
+              </button>
+            </div>
+          </form>
+
+          <aside class="ai-suggestions">
+            <h3>Smart request guidance <span class="ai-badge">AI</span></h3>
+
+            <div class="suggestion-item">
+              <div class="suggestion-label">Suggested category</div>
+              <div class="suggestion-value">Community</div>
+            </div>
+
+            <div class="suggestion-item">
+              <div class="suggestion-label">Detected urgency</div>
+              <div class="suggestion-value">Low</div>
+            </div>
+
+            <div class="suggestion-item">
+              <div class="suggestion-label">Recommended skills</div>
+              <div class="suggestion-value">Communication, Mentoring</div>
+            </div>
+
+            <div class="suggestion-item">
+              <div class="suggestion-label">Potential helpers</div>
+              <div class="suggestion-value">12 available</div>
+            </div>
+
+            <p
+              style="
+                font-size: 0.85rem;
+                color: var(--text-light);
+                margin-top: 1rem;
+              "
+            >
+              AI suggestions are based on your description and community
+              patterns. Apply them to improve your request visibility.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div id="page-detail" class="page">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <span onclick="navigateTo('home')">Home</span> /
+            <span onclick="navigateTo('explore')">Explore</span> /
+            <span>Request</span>
+          </div>
+          <h1>Request Details</h1>
+        </div>
+      </div>
+      <div class="container">
+        <div class="detail-layout">
+          <main class="detail-main">
+            <div class="detail-header">
+              <div class="detail-tags">
+                <span class="tag tag-blue">Career Guidance</span>
+                <span class="tag tag-red">High Priority</span>
+                <span class="tag tag-green">Open</span>
+              </div>
+              <h1 class="detail-title">
+                Need mock interview support for internship applications
+              </h1>
+            </div>
+
+            <div class="request-author" style="margin-bottom: 1.5rem">
+              <div class="author-avatar">SN</div>
+              <div class="author-info">
+                <span class="author-name">Sara Noor</span>
+                <span class="author-location">Islamabad, Pakistan</span>
+              </div>
+            </div>
+
+            <div class="detail-description">
+              <p>
+                I'm applying for frontend development internships and I want to
+                practice interview questions. I've been learning React and
+                JavaScript for the past 6 months but haven't done any real
+                interviews yet.
+              </p>
+              <p style="margin-top: 1rem">
+                Looking for someone who can conduct mock interviews and provide
+                feedback on my communication and technical answers. Ideally,
+                someone with experience in hiring or who has gone through the
+                internship application process recently.
+              </p>
+              <p style="margin-top: 1rem">
+                Available for practice sessions on weekends. Can connect via
+                Google Meet or Zoom.
+              </p>
+            </div>
+
+            <div class="ai-summary">
+              <div class="ai-summary-header">
+                <span>🤖</span> HelpHub AI Summary
+              </div>
+              <p style="color: var(--text-dark); font-size: 0.95rem">
+                This is an entry-level frontend interview preparation request.
+                The user is seeking practical interview experience and feedback.
+                Best matched with mentors who have hiring experience or recent
+                internship success stories.
+              </p>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap">
+              <button class="btn btn-accent">I can help</button>
+              <button class="btn btn-outline">Mark as Solved</button>
+              <button class="btn btn-secondary">Share Request</button>
+            </div>
+          </main>
+
+          <aside class="helpers-section">
+            <h3>Available Helpers</h3>
+
+            <div class="helper-card">
+              <div class="helper-avatar">AK</div>
+              <div class="helper-info">
+                <div class="helper-name">Ayesha Khan</div>
+                <div class="helper-skills">Figma, UI/UX, React</div>
+              </div>
+              <div class="helper-trust">100% Trust</div>
+            </div>
+
+            <div class="helper-card">
+              <div class="helper-avatar">HA</div>
+              <div class="helper-info">
+                <div class="helper-name">Hassan Ali</div>
+                <div class="helper-skills">JavaScript, React, Node.js</div>
+              </div>
+              <div class="helper-trust">88% Trust</div>
+            </div>
+
+            <div class="helper-card">
+              <div class="helper-avatar">MK</div>
+              <div class="helper-info">
+                <div class="helper-name">Maria Khan</div>
+                <div class="helper-skills">Python, ML, Data Science</div>
+              </div>
+              <div class="helper-trust">75% Trust</div>
+            </div>
+
+            <p
+              style="
+                font-size: 0.85rem;
+                color: var(--text-light);
+                margin-top: 1rem;
+                text-align: center;
+              "
+            >
+              Helpers are matched based on skills and availability
+            </p>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div id="page-notifications" class="page">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <span onclick="navigateTo('home')">Home</span> /
+            <span>Notifications</span>
+          </div>
+          <h1>Stay updated on requests, helpers, and trust signals</h1>
+        </div>
+      </div>
+      <div class="container">
+        <div class="notifications-list">
+          <h3 style="margin-bottom: 1rem; color: var(--text-dark)">
+            Live Updates
+          </h3>
+
+          <div class="notification-item unread">
+            <div
+              class="notification-icon"
+              style="background: rgba(16, 185, 129, 0.1); color: var(--success)"
+            >
+              ✅
+            </div>
+            <div class="notification-content">
+              <div class="notification-text">
+                <strong>"Need help"</strong> was marked as solved
+              </div>
+              <div class="notification-meta">
+                <span class="tag tag-green" style="font-size: 0.7rem"
+                  >Status</span
+                >
+                <span>Just now</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="notification-item unread">
+            <div
+              class="notification-icon"
+              style="background: rgba(139, 92, 246, 0.1); color: var(--purple)"
+            >
+              🤝
+            </div>
+            <div class="notification-content">
+              <div class="notification-text">
+                <strong>Ayesha Khan</strong> offered help on "Need help"
+              </div>
+              <div class="notification-meta">
+                <span class="tag tag-purple" style="font-size: 0.7rem"
+                  >Match</span
+                >
+                <span>12 min ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="notification-item unread">
+            <div
+              class="notification-icon"
+              style="background: rgba(59, 130, 246, 0.1); color: var(--info)"
+            >
+              📥
+            </div>
+            <div class="notification-content">
+              <div class="notification-text">
+                <strong>New request</strong> needs your skills: "Figma prototype
+                animation help needed"
+              </div>
+              <div class="notification-meta">
+                <span class="tag tag-blue" style="font-size: 0.7rem"
+                  >Skill Match</span
+                >
+                <span>25 min ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="notification-item unread">
+            <div
+              class="notification-icon"
+              style="background: rgba(236, 72, 153, 0.1); color: var(--pink)"
+            >
+              🏆
+            </div>
+            <div class="notification-content">
+              <div class="notification-text">
+                You earned a new badge: <strong>Fast Responder</strong>
+              </div>
+              <div class="notification-meta">
+                <span class="tag tag-pink" style="font-size: 0.7rem"
+                  >Achievement</span
+                >
+                <span>1 hour ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="notification-item unread">
+            <div
+              class="notification-icon"
+              style="background: rgba(245, 158, 11, 0.1); color: var(--warning)"
+            >
+              ⚡
+            </div>
+            <div class="notification-content">
+              <div class="notification-text">
+                <strong>High priority</strong> request pending: "Need help
+                making my portfolio responsive"
+              </div>
+              <div class="notification-meta">
+                <span class="tag tag-orange" style="font-size: 0.7rem"
+                  >Urgency</span
+                >
+                <span>2 hours ago</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="notification-item">
+            <div
+              class="notification-icon"
+              style="background: rgba(16, 185, 129, 0.1); color: var(--success)"
+            >
+              ✅
+            </div>
+            <div class="notification-content">
+              <div class="notification-text">
+                <strong>Hassan Ali</strong> marked your help as useful
+              </div>
+              <div class="notification-meta">
+                <span class="tag tag-green" style="font-size: 0.7rem"
+                  >Trust +5</span
+                >
+                <span>Yesterday</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="page-leaderboard" class="page">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <span onclick="navigateTo('home')">Home</span> /
+            <span>Leaderboard</span>
+          </div>
+          <h1>Recognize the people who keep the community moving</h1>
+        </div>
+      </div>
+      <div class="container">
+        <div class="leaderboard-layout">
+          <div class="rankings-list">
+            <div class="rankings-header">
+              <h3>Top Helpers Rankings</h3>
+              <span style="color: var(--text-light); font-size: 0.9rem"
+                >This Month</span
+              >
+            </div>
+
+            <div class="rank-item gold">
+              <div class="rank-number rank-1">1</div>
+              <div class="rank-avatar">AI</div>
+              <div class="rank-info">
+                <div class="rank-name">HelpHub AI</div>
+                <div class="rank-stats">
+                  <span>🤖 System</span>
+                  <span>• Automated matching</span>
+                </div>
+              </div>
+              <div class="rank-trust">--</div>
+            </div>
+
+            <div class="rank-item">
+              <div class="rank-number rank-2">2</div>
+              <div class="rank-avatar">HA</div>
+              <div class="rank-info">
+                <div class="rank-name">Hassan Ali</div>
+                <div class="rank-stats">
+                  <span>24 contributions</span>
+                  <span>• JavaScript, React</span>
+                </div>
+              </div>
+              <div class="rank-trust">88%</div>
+            </div>
+
+            <div class="rank-item">
+              <div class="rank-number rank-3">3</div>
+              <div class="rank-avatar">SN</div>
+              <div class="rank-info">
+                <div class="rank-name">Sara Noor</div>
+                <div class="rank-stats">
+                  <span>11 contributions</span>
+                  <span>• Python, Data Analysis</span>
+                </div>
+              </div>
+              <div class="rank-trust">74%</div>
+            </div>
+
+            <div class="rank-item">
+              <div
+                class="rank-number"
+                style="background: var(--bg-light); color: var(--text-medium)"
+              >
+                4
+              </div>
+              <div class="rank-avatar">AK</div>
+              <div class="rank-info">
+                <div class="rank-name">Ayesha Khan</div>
+                <div class="rank-stats">
+                  <span>35 contributions</span>
+                  <span>• Figma, UI/UX</span>
+                </div>
+              </div>
+              <div class="rank-trust">100%</div>
+            </div>
+
+            <div class="rank-item">
+              <div
+                class="rank-number"
+                style="background: var(--bg-light); color: var(--text-medium)"
+              >
+                5
+              </div>
+              <div class="rank-avatar">MK</div>
+              <div class="rank-info">
+                <div class="rank-name">Maria Khan</div>
+                <div class="rank-stats">
+                  <span>8 contributions</span>
+                  <span>• ML, Python</span>
+                </div>
+              </div>
+              <div class="rank-trust">75%</div>
+            </div>
+          </div>
+
+          <div class="badges-section">
+            <h3 style="margin-bottom: 1.5rem">Badge System</h3>
+            <p
+              style="
+                color: var(--text-medium);
+                font-size: 0.9rem;
+                margin-bottom: 1.5rem;
+              "
+            >
+              Trust and achievement badges earned by community members
+            </p>
+
+            <div class="badge-item">
+              <div
+                class="badge-icon"
+                style="
+                  background: rgba(16, 185, 129, 0.1);
+                  color: var(--success);
+                "
+              >
+                🎯
+              </div>
+              <div class="badge-info">
+                <h4>Code Rescuer</h4>
+                <p>Hassan Ali • Solved 10+ coding issues</p>
+              </div>
+            </div>
+
+            <div class="badge-item">
+              <div
+                class="badge-icon"
+                style="
+                  background: rgba(139, 92, 246, 0.1);
+                  color: var(--purple);
+                "
+              >
+                🐛
+              </div>
+              <div class="badge-info">
+                <h4>Bug Hunter</h4>
+                <p>Hassan Ali • Found critical bugs</p>
+              </div>
+            </div>
+
+            <div class="badge-item">
+              <div
+                class="badge-icon"
+                style="background: rgba(59, 130, 246, 0.1); color: var(--info)"
+              >
+                💬
+              </div>
+              <div class="badge-info">
+                <h4>Community Voice</h4>
+                <p>Sara Noor • Active mentor</p>
+              </div>
+            </div>
+
+            <div class="badge-item">
+              <div
+                class="badge-icon"
+                style="background: rgba(236, 72, 153, 0.1); color: var(--pink)"
+              >
+                ⚡
+              </div>
+              <div class="badge-info">
+                <h4>Fast Responder</h4>
+                <p>Ayesha Khan • Quick help</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="page-login" class="page">
+      <div class="login-page">
+        <div class="login-left">
+          <div class="login-left-content">
+            <h2>Enter the support network</h2>
+            <p>
+              Choose a demo identity to explore HelpHub AI as a student, mentor,
+              or both. Experience the full platform with realistic data.
+            </p>
+
+            <div class="demo-options">
+              <div class="demo-option" onclick="navigateTo('dashboard')">
+                <span style="font-size: 1.5rem">👨‍🎓</span>
+                <div>
+                  <div style="font-weight: 600">Student Mode</div>
+                  <div style="font-size: 0.85rem; opacity: 0.8">
+                    Post requests, find help
+                  </div>
+                </div>
+              </div>
+              <div class="demo-option" onclick="navigateTo('dashboard')">
+                <span style="font-size: 1.5rem">👨‍🏫</span>
+                <div>
+                  <div style="font-weight: 600">Mentor Mode</div>
+                  <div style="font-size: 0.85rem; opacity: 0.8">
+                    Help others, build trust
+                  </div>
+                </div>
+              </div>
+              <div class="demo-option" onclick="navigateTo('dashboard')">
+                <span style="font-size: 1.5rem">🌟</span>
+                <div>
+                  <div style="font-weight: 600">Both</div>
+                  <div style="font-size: 0.85rem; opacity: 0.8">
+                    Full experience
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="login-right">
+          <div class="login-form-container">
+            <h2>Authenticate your community profile</h2>
+            <p>
+              Sign in to access your personalized dashboard and connect with the
+              community.
+            </p>
+
+            <form>
+              <div class="form-group">
+                <label>Username</label>
+                <input
+                  type="text"
+                  class="form-input"
+                  value="Ayesha Khan"
+                  readonly
+                />
+              </div>
+
+              <div class="form-group">
+                <label>Role</label>
+                <input type="text" class="form-input" value="Both" readonly />
+              </div>
+
+              <div class="form-group">
+                <label>Email</label>
+                <input
+                  type="email"
+                  class="form-input"
+                  value="community@helphub.ai"
+                  readonly
+                />
+              </div>
+
+              <div class="form-group">
+                <label>Password</label>
+                <input
+                  type="password"
+                  class="form-input"
+                  value="••••••••"
+                  readonly
+                />
+              </div>
+
+              <button
+                type="button"
+                class="btn btn-accent"
+                style="width: 100%; margin-top: 1rem"
+                onclick="navigateTo('dashboard')"
+              >
+                <!-- Continue to dashboard -->
+              </button>
+            </form>
+
+            <p
+              style="
+                text-align: center;
+                margin-top: 1.5rem;
+                font-size: 0.85rem;
+                color: var(--text-light);
+              "
+            >
+              Demo mode enabled • No real credentials required
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="page-profile" class="page">
+      <div class="page-header">
+        <div class="container">
+          <div class="breadcrumb">
+            <span onclick="navigateTo('home')">Home</span> /
+            <span>Profile</span>
+          </div>
+          <h1>Profile</h1>
+        </div>
+      </div>
+      <div class="container">
+        <div class="profile-layout">
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <span class="profile-card-title">Public Profile</span>
+              <span class="tag tag-green">Active</span>
+            </div>
+
+            <div class="profile-avatar-large">AK</div>
+            <h2 class="profile-name">Ayesha Khan</h2>
+            <p class="profile-role">Both • Karachi, Pakistan</p>
+
+            <div class="profile-stats">
+              <div>
+                <div class="profile-stat-value">100%</div>
+                <div class="profile-stat-label">Trust Score</div>
+              </div>
+              <div>
+                <div class="profile-stat-value">35</div>
+                <div class="profile-stat-label">Contributions</div>
+              </div>
+              <div>
+                <div class="profile-stat-value">12</div>
+                <div class="profile-stat-label">People Helped</div>
+              </div>
+            </div>
+
+            <h4 style="margin-bottom: 0.75rem; font-size: 0.9rem">Skills</h4>
+            <div class="profile-skills">
+              <span class="profile-skill">Figma</span>
+              <span class="profile-skill">UI/UX Design</span>
+              <span class="profile-skill">HTML/CSS</span>
+              <span class="profile-skill">Career Guidance</span>
+              <span class="profile-skill">JavaScript</span>
+            </div>
+
+            <h4 style="margin-bottom: 0.75rem; font-size: 0.9rem">
+              Badges Earned
+            </h4>
+            <div class="profile-badges">
+              <span class="profile-badge">🎨 Design Ally</span>
+              <span class="profile-badge">⚡ Fast Responder</span>
+              <span class="profile-badge">🏆 Top Mentor</span>
+            </div>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <span class="profile-card-title">Edit Profile</span>
+            </div>
+
+            <form>
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" class="form-input" value="Ayesha Khan" />
+              </div>
+
+              <div class="form-group">
+                <label>Location</label>
+                <input
+                  type="text"
+                  class="form-input"
+                  value="Karachi, Pakistan"
+                />
+              </div>
+
+              <div class="form-group">
+                <label>Skills</label>
+                <textarea class="form-textarea" style="min-height: 80px">
+Figma, UI/UX Design, HTML/CSS, Career Guidance, JavaScript</textarea
+                >
+              </div>
+
+              <div class="form-group">
+                <label>Interests</label>
+                <textarea class="form-textarea" style="min-height: 80px">
+Mentoring students, UI design reviews, career advice sessions</textarea
+                >
+              </div>
+
+              <div class="form-group">
+                <label>Availability</label>
+                <select class="form-select">
+                  <option>Weekends</option>
+                  <option>Weekdays</option>
+                  <option>Evenings</option>
+                  <option>Flexible</option>
+                </select>
+              </div>
+
+              <button
+                type="button"
+                class="btn btn-accent"
+                style="width: 100%; margin-top: 1rem"
+              >
+                Save profile
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
